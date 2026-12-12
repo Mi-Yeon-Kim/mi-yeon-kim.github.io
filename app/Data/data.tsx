@@ -20,7 +20,7 @@ export const profile: Profile =
 
     links: {
         linkedin: 'miyeonkim',
-        email: 'miyeonkim.dev+website@gmail.com',
+        email: 'miyeonkim.dev+web@gmail.com',
         resume: './Resume.pdf',
         github: 'Mi-Yeon-Kim'
     },
@@ -31,6 +31,39 @@ export const profile: Profile =
     },
 
     jobs: [
+        {
+            title: "Senior Software Engineering Consultant",
+            company: "Capco",
+            timeline: {
+                start: "Aug. 2026",
+                end: "Present"
+            },
+            descriptions: [
+                "Performed microservice upgrade from consuming and providing SOAP endpoints to RESTful APIs built with ASP.NET Core and .NET 9.0.",
+                "Maintained microservices architecture platform through systematic feature enhancements and bug fixes.",
+                "Wrote DB connection service using Dapper to execute optimized SQL queries.",
+                "Consulted to advise upgrade plan to migrate to .NET 10 LTS",
+                "Upgraded CI/CD pipelines for deployment to Kubernetes clusters hosted in Azure.",
+                "Created Kubernetes configuration for deployment of microservice and connection to existing internal services.",
+            ],
+            tags: [
+                "C#",
+                ".NET 9.0",
+                "React",
+                "Dapper",
+                "TypeScript",
+                "REST",
+                "SQL Server",
+                "Node.js",
+                "JSON",
+                "Microservices",
+                "SOAP",
+                "ASP.NET Core",
+                "Kubernetes",
+                "Docker",
+                "DevOps",
+            ]
+        },
         {
             title: "Senior Full-Stack Software Engineer",
             company: "InvestCloud, Inc.",
